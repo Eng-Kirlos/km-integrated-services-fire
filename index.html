@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>KM Integrated Services - أنظمة أمنية متكاملة</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Cairo', sans-serif; }
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.5)),
+                  url('https://images.unsplash.com/photo-1558618047-3c8c98bd6a6a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+      background-size: cover;
+      background-position: center;
+    }
+    .section { display: none; }
+    .section.active { display: block; }
+    .nav-link { cursor: pointer; }
+  </style>
+</head>
+<body class="bg-gray-100">
+
+  <!-- Header -->
+  <header class="bg-white shadow-lg sticky top-0 z-50">
+    <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <div class="w-12 h-12 rounded-full bg-blue-800 text-white flex items-center justify-center text-2xl font-bold">K</div>
+        <div>
+          <h1 class="text-xl font-bold text-blue-900">KM Integrated Services</h1>
+          <p class="text-xs text-gray-600">أنظمة الأمن والشبكات المتكاملة</p>
+        </div>
+      </div>
+      <nav class="hidden md:flex gap-6 text-lg">
+        <a class="nav-link text-blue-700 font-bold" data-section="home">الرئيسية</a>
+        <a class="nav-link hover:text-blue-700" data-section="services">الخدمات</a>
+        <a class="nav-link hover:text-blue-700" data-section="contact">اتصل بنا</a>
+      </nav>
+      <button class="md:hidden text-2xl" onclick="document.getElementById('mobile').classList.toggle('hidden')">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+    <div id="mobile" class="hidden md:hidden bg-white border-t">
+      <a class="nav-link block px-4 py-2 hover:bg-gray-100" data-section="home">الرئيسية</a>
+      <a class="nav-link block px-4 py-2 hover:bg-gray-100" data-section="services">الخدمات</a>
+      <a class="nav-link block px-4 py-2 hover:bg-gray-100" data-section="contact">اتصل بنا</a>
+    </div>
+  </header>
+
+  <!-- ===== الصفحة الرئيسية ===== -->
+  <section id="home" class="section active">
+    <!-- Hero -->
+    <div class="hero h-96 flex items-center justify-center text-center text-white">
+      <div>
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">نظام أمني متكامل</h1>
+        <p class="text-xl mb-6">حماية ذكية – شبكات قوية – راحة بال تامة</p>
+        <button class="nav-link bg-amber-500 hover:bg-amber-600 text-white font-bold py-3 px-8 rounded-lg" data-section="services">
+          اكتشف خدماتنا
+        </button>
+      </div>
+    </div>
+    <!-- About -->
+    <div class="py-16 bg-white">
+      <div class="container mx-auto px-4 text-center max-w-3xl">
+        <h2 class="text-3xl font-bold text-blue-900 mb-6">من نحن؟</h2>
+        <p class="text-lg leading-relaxed">
+          <strong>KM Integrated Services</strong> هي شركة رائدة في تقديم حلول الأمن والحماية والشبكات للشركات والمصانع في مصر والإمارات.
+          نقدم أنظمة متكاملة تشمل إطفاء الحريق، الإنذار، كاميرات المراقبة، التحكم في الدخول، وتمديد شبكات الاتصالات بأعلى معايير الجودة والأمان.
+        </p>
+      </div>
+    </div>
+    <!-- Quick Services -->
+    <div class="py-16 bg-gray-50">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center text-blue-900 mb-12">خدماتنا الرئيسية</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="bg-white p-6 rounded-xl shadow-lg text-center">
+            <i class="fas fa-fire-extinguisher text-4xl text-red-600 mb-4"></i>
+            <h3 class="font-bold text-xl mb-2">إطفاء الحريق</h3>
+            <p>أنظمة CO2، FM200، رذاذ الماء</p>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow-lg text-center">
+            <i class="fas fa-bell text-4xl text-orange-600 mb-4"></i>
+            <h3 class="font-bold text-xl mb-2">إنذار الحريق</h3>
+            <p>كشف مبكر وإشعارات فورية</p>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow-lg text-center">
+            <i class="fas fa-camera text-4xl text-blue-600 mb-4"></i>
+            <h3 class="font-bold text-xl mb-2">كاميرات مراقبة</h3>
+            <p>رؤية ليلية وتحليل ذكي</p>
+          </div>
+        </div>
+        <div class="text-center mt-10">
+          <button class="nav-link text-blue-700 font-bold hover:underline" data-section="services">
+            عرض جميع الخدمات
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== صفحة الخدمات ===== -->
+  <section id="services" class="section">
+    <div class="py-16 container mx-auto px-4 max-w-5xl">
+      <h2 class="text-4xl font-bold text-center text-blue-900 mb-12">جميع خدماتنا</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="bg-white p-6 rounded-xl shadow-lg flex gap-4">
+          <i class="fas fa-fire-extinguisher text-4xl text-red-600"></i>
+          <div>
+            <h3 class="font-bold text-xl">أنظمة إطفاء الحريق</h3>
+            <p>تصميم وتركيب أنظمة CO2، FM200، رذاذ الماء مع صيانة دورية.</p>
+          </div>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-lg flex gap-4">
+          <i class="fas fa-bell text-4xl text-orange-600"></i>
+          <div>
+            <h3 class="font-bold text-xl">أنظمة إنذار الحريق</h3>
+            <p>كاشفات دخان وحرارة، لوحات تحكم، تكامل مع الطوارئ.</p>
+          </div>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-lg flex gap-4">
+          <i class="fas fa-camera text-4xl text-blue-600"></i>
+          <div>
+            <h3 class="font-bold text-xl">كاميرات المراقبة</h3>
+            <p>كاميرات IP بدقة 4K، رؤية ليلية، تخزين سحابي، تحليل ذكي.</p>
+          </div>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-lg flex gap-4">
+          <i class="fas fa-id-card text-4xl text-green-600"></i>
+          <div>
+            <h3 class="font-bold text-xl">التحكم في الدخول</h3>
+            <p>بطاقات، بصمة، وجه، تقارير حضور وانصراف.</p>
+          </div>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-lg flex gap-4">
+          <i class="fas fa-network-wired text-4xl text-purple-600"></i>
+          <div>
+            <h3 class="font-bold text-xl">تكوين الشبكات الداخلية</h3>
+            <p>LAN، Wi-Fi، VLAN، راوترات احترافية، أمان الشبكة.</p>
+          </div>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-lg flex gap-4">
+          <i class="fas fa-ethernet text-4xl text-gray-700"></i>
+          <div>
+            <h3 class="font-bold text-xl">تمديد كابلات الاتصالات</h3>
+            <p>كابلات Cat6، فايبر أوبتك، تقوية الإشارة في المصانع.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== صفحة التواصل (إيميل + واتساب) ===== -->
+  <section id="contact" class="section">
+    <div class="py-16 container mx-auto px-4 max-w-2xl">
+      <h2 class="text-4xl font-bold text-center text-blue-900 mb-10">تواصل معنا</h2>
+
+      <!-- نموذج للإيميل + واتساب -->
+      <div class="bg-white p-8 rounded-xl shadow-lg">
+        <form id="contact-form" class="space-y-4">
+          <input type="text" id="name" placeholder="الاسم" required class="w-full p-3 border rounded-lg">
+          <input type="tel" id="phone" placeholder="رقم الجوال" required class="w-full p-3 border rounded-lg">
+          <input type="email" id="email" placeholder="البريد الإلكتروني" required class="w-full p-3 border rounded-lg">
+          <textarea id="message" rows="4" placeholder="الرسالة" required class="w-full p-3 border rounded-lg"></textarea>
+
+          <!-- أزرار الإرسال -->
+          <div class="grid md:grid-cols-2 gap-4">
+            <button type="button" onclick="sendViaEmail()" class="bg-blue-700 text-white font-bold py-3 rounded-lg hover:bg-blue-800 flex items-center justify-center gap-2">
+              <i class="fas fa-envelope"></i> إرسال بالبريد
+            </button>
+            <button type="button" onclick="sendViaWhatsApp()" class="bg-green-600 text-white font-bold py-3 rounded-lg hover:bg-green-700 flex items-center justify-center gap-2">
+              <i class="fab fa-whatsapp"></i> تواصل عبر واتساب
+            </button>
+          </div>
+          <p id="status" class="mt-4 text-center font-bold"></p>
+        </form>
+      </div>
+
+      <div class="mt-8 text-center space-y-2">
+        <p><a href="https://wa.me/201200522107" class="text-green-600 font-bold">+201200522107 (مصر)</a></p>
+        <p><a href="https://wa.me/971504149420" class="text-green-600 font-bold">+971504149420 (الإمارات)</a></p>
+        <p>البريد: <a href="mailto:j.kirlos.elia@gmail.com" class="text-blue-700">j.kirlos.elia@gmail.com</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-blue-900 text-white py-8 text-center">
+    <div class="container mx-auto px-4">
+      <p class="text-sm">
+        جوال مصر: <a href="https://wa.me/201200522107" class="underline text-green-400">+201200522107</a> |
+        الإمارات: <a href="https://wa.me/971504149420" class="underline text-green-400">+971504149420</a>
+      </p>
+      <p class="mt-2 text-xs">© 2025 KM Integrated Services. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript للتنقل + إيميل + واتساب -->
+  <script>
+    // التنقل بين الصفحات
+    document.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', function() {
+        const section = this.getAttribute('data-section');
+        document.querySelectorAll('.section').forEach(sec => sec.classList.remove('active'));
+        document.getElementById(section).classList.add('active');
+        document.getElementById('mobile').classList.add('hidden');
+      });
+    });
+
+    // إرسال بالإيميل
+    function sendViaEmail() {
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      if (!name || !phone || !email || !message) {
+        document.getElementById('status').innerHTML = '<span class="text-red-600">يرجى ملء جميع الحقول</span>';
+        return;
+      }
+
+      const subject = encodeURIComponent(`استفسار من ${name}`);
+      const body = encodeURIComponent(
+`الاسم: ${name}
+رقم الجوال: ${phone}
+البريد الإلكتروني: ${email}
+
+الرسالة:
+${message}
+
+---
+تم الإرسال من موقع KM Integrated Services`
+      );
+
+      window.location.href = `mailto:j.kirlos.elia@gmail.com?subject=${subject}&body=${body}`;
+      document.getElementById('status').innerHTML = '<span class="text-green-600">جاري فتح البريد... أرسل الرسالة!</span>';
+      setTimeout(() => document.getElementById('contact-form').reset(), 1000);
+    }
+
+    // إرسال عبر واتساب
+    function sendViaWhatsApp() {
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      if (!name || !phone || !email || !message) {
+        document.getElementById('status').innerHTML = '<span class="text-red-600">يرجى ملء جميع الحقول</span>';
+        return;
+      }
+
+      const text = encodeURIComponent(
+`مرحبًا، أنا *${name}*
+رقمي: ${phone}
+إيميلي: ${email}
+
+الرسالة:
+${message}
+
+أريد استشارة حول خدماتكم.`
+      );
+
+      // اختر رقمك الشخصي هنا (مصر أو الإمارات)
+      const whatsappNumber = "201200522107"; // غيّر هنا لو عايز الإمارات
+
+      window.open(`https://wa.me/${whatsappNumber}?text=${text}`, '_blank');
+      document.getElementById('status').innerHTML = '<span class="text-green-600">جاري فتح واتساب... أرسل الرسالة!</span>';
+      setTimeout(() => document.getElementById('contact-form').reset(), 1000);
+    }
+  </script>
+
+</body>
+</html>
